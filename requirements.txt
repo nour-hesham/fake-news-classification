@@ -1,0 +1,11 @@
+pandas
+openpyxl
+torch
+transformers==4.56.2
+datasets
+accelerate
+scikit-learn
+langid==1.1.6
+matplotlib
+seaborn
+jupyterlab
